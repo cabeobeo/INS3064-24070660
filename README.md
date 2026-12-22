@@ -1,4 +1,4 @@
-# INS30642 – Coursework Repository — Multimedia Design and Web Development
+# INS306404 – Coursework Repository — Multimedia Design and Web Development
 
 ## Student Information
 - **Full Name:** Nguyen Thi Thanh Ha
