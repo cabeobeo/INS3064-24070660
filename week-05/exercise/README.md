@@ -27,4 +27,4 @@ Note: `01_crud.sql` resets the `products` table in the `crud_practice` database.
 - After deleting out-of-stock items only 8 products remain, so page 2 of the pagination is empty.
 
 ## Demo video
-<YouTube URL>
+[<YouTube>](https://youtu.be/3ogKwxI1tmI)
