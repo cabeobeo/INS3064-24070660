@@ -44,4 +44,4 @@ erDiagram
 - Many-to-many relationships cannot be stored in one column, so I used junction tables (`post_tags`, `book_authors`).
 
 ## Demo video
-<YouTube URL>
+[<YouTube>](https://youtu.be/Q9igtK6hK24)
