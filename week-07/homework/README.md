@@ -29,4 +29,4 @@ Write ten advanced SQL queries on the Homework 6 bookstore database, with commen
 - Months without orders would disappear, so I build all 12 months with `UNION ALL`.
 
 ## Demo video
-<YouTube URL>
+https://youtu.be/GLY9p999gSQ
