@@ -36,4 +36,4 @@ erDiagram
 - A reader can borrow many books and a book can be borrowed many times, so I added a `borrowing_records` table.
 
 ## Demo video
-<YouTube URL>
+[<YouTube>](https://youtu.be/BGDKXJkuXVs)
