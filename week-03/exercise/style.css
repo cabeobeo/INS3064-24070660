@@ -1,0 +1,6 @@
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #eef0fb; padding: 20px; color: #333; }
+.card { background: white; max-width: 400px; margin: 40px auto; padding: 30px; border-radius: 12px; }
+input, textarea, select, button { width: 100%; box-sizing: border-box; padding: 10px; margin: 5px 0 12px; font: inherit; }
+button { background: #667eea; color: white; border: 0; border-radius: 6px; cursor: pointer; }
+.error { color: #c0392b; }
+.success { color: #1e8449; }
