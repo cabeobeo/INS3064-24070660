@@ -28,4 +28,4 @@ Build three PHP programs: a BMI calculator with an assessment, a multiplication 
 - The table is wide, so it scrolls sideways on small screens.
 
 ## Demo video
-<YouTube URL>
+[<YouTube>](https://youtu.be/MMRjl3Hsl7g)
