@@ -29,4 +29,4 @@ Build a PHP page that calculates each student's average, highest score, lowest s
 - A whole-number average such as 90 should show one decimal place, so I used `number_format()`.
 
 ## Demo video
-<YouTube URL>
+[<YouTube>](https://youtu.be/3xiHzHPoRPA)
