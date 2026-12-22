@@ -31,4 +31,4 @@ Design an online bookstore database in third normal form, with a text ERD, SQL c
 - The order total repeats information, so I calculate it from the order items.
 
 ## Demo video
-<YouTube URL>
+[<YouTube>](https://youtu.be/Y7JKZMJ0P0M)
