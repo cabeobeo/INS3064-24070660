@@ -25,4 +25,4 @@ Use JOINs to combine data from several tables and create sales reports.
 - A normal `JOIN` hides rows without a match, so I used `LEFT JOIN` with `IS NULL` to find them.
 
 ## Demo video
-<YouTube URL>
+[<YouTube>](https://youtu.be/A35vCaW8Pz8)
