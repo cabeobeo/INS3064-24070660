@@ -30,4 +30,4 @@ Design and create a MySQL database for a university course registration system, 
 - Storing a letter grade next to the number would repeat information, so I store only the numeric grade.
 
 ## Demo video
-<YouTube URL>
+[<YouTube>](https://youtu.be/T0u97fiA5Tg)
