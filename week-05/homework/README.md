@@ -29,4 +29,4 @@ Write ten commented SQL queries on the Homework 4 database, each with its expect
 - Equal grades can change the row order, so I added a second sort column.
 
 ## Demo video
-<YouTube URL>
+[<YouTube>](https://youtu.be/SL4dnrM85Vc)
