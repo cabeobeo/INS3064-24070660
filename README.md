@@ -1,11 +1,9 @@
-# INS3064 – Coursework Repository
-
-# INS3064 — Multimedia Design and Web Development
+# INS30642 – Coursework Repository — Multimedia Design and Web Development
 
 ## Student Information
 - **Full Name:** Nguyen Thi Thanh Ha
 - **Student ID:** 24070660
-- **Course:** INS3064 — Multimedia Design and Web Development
+- **Course:** INS30642 — Multimedia Design and Web Development
 - **Lecturer:** MSc. Ta Chi Hieu (`hieutc@tlu.edu.vn`)
 - **YouTube Playlist:**
   + Excercise videos: https://youtube.com/playlist?list=PLP5FTSuDtCP4&si=4nha-JJhhAuFLUuL
